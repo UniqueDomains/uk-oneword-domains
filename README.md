@@ -4,9 +4,9 @@
 
 1,000 real .uk one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
 
-Each word exists once on each ending. Unique.domains tracks [52,429 names on .uk](https://unique.domains/tld/uk); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+Each word exists once on each ending. Unique.domains tracks [56,042 names on .uk](https://unique.domains/tld/uk); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
 
-36,539 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+39,439 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
 Live page: [unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=top_tld_page)
 
@@ -40,6 +40,8 @@ The first 20 rows of the file, in the file's order.
 | heartland.uk   | resell    | —              | —             | high           | low    | 9      |
 | crimebuster.uk | available | $6.98          | $9.98         | high           | low    | 11     |
 | extenuate.uk   | available | $6.98          | $9.98         | high           | low    | 9      |
+| catechist.uk   | available | $6.49          | $6.49         | high           | low    | 9      |
+| salesrobot.uk  | available | $6.09          | $6.09         | high           | low    | 10     |
 | flirtation.uk  | available | $5.30          | $5.30         | high           | low    | 10     |
 | horsebean.uk   | available | $5.42          | $5.42         | high           | low    | 9      |
 | cagr.uk        | available | $2.25          | $6.49         | high           | low    | 4      |
@@ -50,8 +52,6 @@ The first 20 rows of the file, in the file's order.
 | bicep.uk       | resell    | —              | —             | high           | low    | 5      |
 | campanula.uk   | available | $6.49          | $6.49         | high           | low    | 9      |
 | vexillum.uk    | available | $6.49          | $6.49         | high           | low    | 8      |
-| teakwood.uk    | available | $5.42          | $5.42         | high           | low    | 8      |
-| recutting.uk   | available | $6.49          | $6.49         | high           | low    | 9      |
 
 ## What is in the data
 
@@ -70,7 +70,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 21,512 names in the live list today.
+- The files hold 1,000 rows of the 24,234 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
