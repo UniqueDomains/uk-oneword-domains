@@ -1,18 +1,26 @@
-# Available .UK One-Word Domains
+# 43,605 Available One-Word .uk Domains
 
-**Looking for a name, not a file?** [Find the strongest domain still available for your business](https://unique.domains/?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=top_home).
+43,605 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
-1,000 real .uk one-word domain names, refreshed every night, with their status and, when known, the price to register or buy them and what they renew at. One line of pandas, no scraping, no key.
+This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-Each word exists once on each ending. Unique.domains tracks [59,446 names on .uk](https://unique.domains/tld/uk); this file is an extract of the ones you can still register or buy, in the list's own neutral order, not a ranking.
+**[See all 43,605 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
-42,236 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+**How many one-word .uk domains are still available?**
 
-Live page: [unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=top_tld_page)
+43,605 of the 60,980 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
-<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
+**How much does a .uk domain cost?**
+
+Porkbun is the cheapest first year today at $4.37, and renews at $5.66.
+
+**What do .uk domains sell for?**
+
+27 .uk sales in the last 12 months, median $1,000.
 
 ## Download
+
+<img alt="updated: daily" src="https://img.shields.io/badge/updated-daily-0969da"> <img alt="extract: 1,000 rows" src="https://img.shields.io/badge/extract-1%2C000%20rows-8250df"> <img alt="formats: CSV | JSON" src="https://img.shields.io/badge/formats-CSV%20%7C%20JSON-f59e0b"> <img alt="licence: CC BY 4.0" src="https://img.shields.io/badge/licence-CC%20BY%204.0-2ea44f">
 
 - [uk.csv](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv), 1,000 rows
 - [uk.json](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json), 1,000 rows
@@ -24,34 +32,34 @@ df = pd.read_csv("https://raw.githubusercontent.com/UniqueDomains/uk-oneword-dom
 print(df.head())
 ```
 
-Also on Kaggle, with every ending: [One-Word Domains by Ending](https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending).
+Also on <a href="https://www.kaggle.com/datasets/uniquedomains/one-word-domains-by-ending"><img alt="Kaggle" src="https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white"></a> <a href="https://huggingface.co/datasets/UniqueDomains/oneword-domains-by-ending"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?logo=huggingface&logoColor=black"></a>
 
 ## Sample rows
 
-The first 20 rows of the file, in the file's order.
+The first 20 names of the file in alphabetical order.
 
-| domain         | status    | purchase_price | renewal_price | attractiveness | demand | length |
-| -------------- | --------- | -------------- | ------------- | -------------- | ------ | ------ |
-| craniology.uk  | available | $5.42          | $5.42         | high           | low    | 10     |
-| afterbay.uk    | available | $6.49          | $6.49         | high           | low    | 8      |
-| ctv.uk         | resell    | —              | —             | high           | low    | 3      |
-| humified.uk    | available | $6.13          | $6.13         | medium         | low    | 8      |
-| tachykinin.uk  | available | $6.49          | $6.49         | high           | low    | 10     |
-| heartland.uk   | resell    | —              | —             | high           | low    | 9      |
-| crimebuster.uk | available | $6.98          | $9.98         | high           | low    | 11     |
-| extenuate.uk   | available | $6.98          | $9.98         | high           | low    | 9      |
-| catechist.uk   | available | $6.49          | $6.49         | high           | low    | 9      |
-| salesrobot.uk  | available | $6.09          | $6.09         | high           | low    | 10     |
-| flirtation.uk  | available | $5.30          | $5.30         | high           | low    | 10     |
-| relink.uk      | resell    | —              | —             | high           | medium | 6      |
-| horsebean.uk   | available | $5.42          | $5.42         | high           | low    | 9      |
-| cagr.uk        | available | $2.25          | $6.49         | high           | low    | 4      |
-| envisioned.uk  | available | $6.49          | $6.49         | high           | low    | 10     |
-| crossappeal.uk | available | $5.66          | $5.66         | high           | low    | 12     |
-| reship.uk      | available | $5.42          | $5.42         | high           | low    | 6      |
-| unused.uk      | resell    | —              | —             | high           | low    | 6      |
-| bicep.uk       | resell    | —              | —             | high           | low    | 5      |
-| campanula.uk   | available | $6.49          | $6.49         | high           | low    | 9      |
+| domain         | status    | purchase_price | renewal_price | demand | length |
+| -------------- | --------- | -------------- | ------------- | ------ | ------ |
+| aacm.uk        | available | $5.30          | $5.30         | low    | 4      |
+| abounds.uk     | available | $6.98          | $9.98         | low    | 7      |
+| abut.uk        | resell    | —              | —             | low    | 4      |
+| accredition.uk | available | $5.42          | $5.42         | low    | 11     |
+| acquit.uk      | resell    | —              | —             | low    | 6      |
+| acrylate.uk    | available | $6.98          | $9.98         | low    | 8      |
+| acushla.uk     | available | $5.42          | $5.42         | low    | 7      |
+| acylation.uk   | available | $5.30          | $5.30         | low    | 9      |
+| aflare.uk      | available | $5.30          | $5.30         | low    | 6      |
+| afs.uk         | resell    | —              | —             | low    | 3      |
+| afterbay.uk    | available | $6.49          | $6.49         | low    | 8      |
+| aguaje.uk      | available | $5.42          | $5.42         | low    | 6      |
+| airframe.uk    | available | $6.49          | $6.49         | low    | 8      |
+| akathisia.uk   | available | $5.42          | $5.42         | low    | 9      |
+| alae.uk        | available | $6.49          | $6.49         | low    | 4      |
+| alarmist.uk    | available | $6.49          | $6.49         | low    | 8      |
+| alienate.uk    | resell    | —              | —             | low    | 8      |
+| allocations.uk | resell    | —              | —             | low    | 11     |
+| allotee.uk     | available | $6.98          | $9.98         | low    | 7      |
+| aloes.uk       | available | $6.49          | $6.49         | low    | 5      |
 
 ## What is in the data
 
@@ -70,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 25,764 names in the live list today.
+- The files hold 1,000 rows of the 28,712 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
