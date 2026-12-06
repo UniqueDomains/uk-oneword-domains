@@ -1,14 +1,14 @@
-# 43,605 Available One-Word .uk Domains
+# 46,426 Available One-Word .uk Domains
 
-43,605 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+46,426 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 43,605 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (4,549 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (42,615 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (19,453)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
+**[See all 46,426 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (5,194 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (44,891 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
 **How many one-word .uk domains are still available?**
 
-43,605 of the 60,980 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+46,426 of the 64,132 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .uk domain cost?**
 
@@ -43,8 +43,7 @@ The first 20 names of the file in alphabetical order.
 | aacm.uk        | available | $5.30          | $5.30         | low    | 4      |
 | abounds.uk     | available | $6.98          | $9.98         | low    | 7      |
 | abut.uk        | resell    | —              | —             | low    | 4      |
-| accredition.uk | available | $5.42          | $5.42         | low    | 11     |
-| acquit.uk      | resell    | —              | —             | low    | 6      |
+| abutt.uk       | available | $6.08          | $6.08         | low    | 5      |
 | acrylate.uk    | available | $6.98          | $9.98         | low    | 8      |
 | acushla.uk     | available | $5.42          | $5.42         | low    | 7      |
 | acylation.uk   | available | $5.30          | $5.30         | low    | 9      |
@@ -55,11 +54,12 @@ The first 20 names of the file in alphabetical order.
 | airframe.uk    | available | $6.49          | $6.49         | low    | 8      |
 | akathisia.uk   | available | $5.42          | $5.42         | low    | 9      |
 | alae.uk        | available | $6.49          | $6.49         | low    | 4      |
+| alapa.uk       | available | $5.42          | $5.42         | low    | 5      |
 | alarmist.uk    | available | $6.49          | $6.49         | low    | 8      |
+| alchemilla.uk  | available | $6.49          | $6.49         | low    | 10     |
 | alienate.uk    | resell    | —              | —             | low    | 8      |
 | allocations.uk | resell    | —              | —             | low    | 11     |
 | allotee.uk     | available | $6.98          | $9.98         | low    | 7      |
-| aloes.uk       | available | $6.49          | $6.49         | low    | 5      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 28,712 names in the live list today.
+- The files hold 1,000 rows of the 32,533 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
@@ -119,6 +119,7 @@ One-word domains by ending:
 - [.now](https://github.com/UniqueDomains/now-oneword-domains), [page](https://unique.domains/tld/now?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
 - [.org](https://github.com/UniqueDomains/org-oneword-domains), [page](https://unique.domains/tld/org?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
 - [.sh](https://github.com/UniqueDomains/sh-oneword-domains), [page](https://unique.domains/tld/sh?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
+- [.si](https://github.com/UniqueDomains/si-oneword-domains), [page](https://unique.domains/tld/si?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
 - [.to](https://github.com/UniqueDomains/to-oneword-domains), [page](https://unique.domains/tld/to?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
 - [.tv](https://github.com/UniqueDomains/tv-oneword-domains), [page](https://unique.domains/tld/tv?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
 - [.us](https://github.com/UniqueDomains/us-oneword-domains), [page](https://unique.domains/tld/us?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=related_tld_page)
