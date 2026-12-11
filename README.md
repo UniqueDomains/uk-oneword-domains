@@ -1,14 +1,14 @@
-# 60,334 Available One-Word .uk Domains
+# 63,251 Available One-Word .uk Domains
 
-60,334 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+63,251 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 60,334 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (7,977 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (56,178 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (20,529)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
+**[See all 63,251 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (8,374 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (58,406 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (24,161)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
 **How many one-word .uk domains are still available?**
 
-60,334 of the 79,376 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+63,251 of the 82,579 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .uk domain cost?**
 
@@ -43,7 +43,6 @@ The first 20 names of the file in alphabetical order.
 | aacm.uk       | available | $5.30          | $5.30         | low    | 4      |
 | abaxially.uk  | available | $6.49          | $6.49         | low    | 9      |
 | abiotrophy.uk | available | $6.49          | $6.49         | low    | 10     |
-| abounds.uk    | available | $6.98          | $9.98         | low    | 7      |
 | abrogator.uk  | available | $6.49          | $6.49         | low    | 9      |
 | abutt.uk      | available | $6.08          | $6.08         | low    | 5      |
 | acardia.uk    | available | $5.42          | $5.42         | low    | 7      |
@@ -53,13 +52,14 @@ The first 20 names of the file in alphabetical order.
 | acylation.uk  | available | $5.30          | $5.30         | low    | 9      |
 | adynamia.uk   | available | $5.42          | $5.42         | low    | 8      |
 | aerially.uk   | available | $6.49          | $6.49         | low    | 8      |
+| aeronat.uk    | available | $6.49          | $6.49         | low    | 7      |
 | aflare.uk     | available | $5.30          | $5.30         | low    | 6      |
 | afs.uk        | resell    | —              | —             | low    | 3      |
 | afterbay.uk   | available | $6.49          | $6.49         | low    | 8      |
 | agogic.uk     | available | $6.08          | $6.08         | low    | 6      |
 | agribiont.uk  | available | $6.49          | $6.49         | low    | 9      |
-| aguaje.uk     | available | $5.42          | $5.42         | low    | 6      |
-| airframe.uk   | available | $6.49          | $6.49         | low    | 8      |
+| ahpcrc.uk     | available | $5.42          | $5.42         | low    | 6      |
+| airframe.uk   | available | $6.49          | $6.49         | medium | 8      |
 
 ## What is in the data
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 47,114 names in the live list today.
+- The files hold 1,000 rows of the 50,179 names in the live list today.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
