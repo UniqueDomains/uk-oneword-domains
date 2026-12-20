@@ -1,14 +1,14 @@
-# 86,048 Available One-Word .uk Domains
+# 89,402 Available One-Word .uk Domains
 
-86,048 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+89,402 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 86,048 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (14,190 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (77,832 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
+**[See all 89,402 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (15,279 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (80,853 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (27,278)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
 **How many one-word .uk domains are still available?**
 
-86,048 of the 106,862 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+89,402 of the 110,377 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .uk domain cost?**
 
@@ -51,7 +51,6 @@ The first 20 names of the file in alphabetical order.
 | achronic.uk      | available | $5.42          | $5.42         | low    | 8      |
 | acidophilic.uk   | available | $5.30          | $5.30         | low    | 11     |
 | aerially.uk      | available | $6.49          | $6.49         | low    | 8      |
-| aeronat.uk       | available | $6.49          | $6.49         | low    | 7      |
 | affectedness.uk  | available | $6.98          | $9.98         | low    | 12     |
 | affectiveness.uk | available | $6.98          | $9.98         | low    | 13     |
 | affronte.uk      | available | $5.42          | $5.42         | low    | 8      |
@@ -60,6 +59,7 @@ The first 20 names of the file in alphabetical order.
 | aftersmile.uk    | available | $5.30          | $5.30         | low    | 10     |
 | afterwave.uk     | available | $5.98          | $5.98         | low    | 9      |
 | agenize.uk       | available | $6.49          | $6.49         | low    | 7      |
+| agogic.uk        | available | $6.08          | $6.08         | low    | 6      |
 
 ## What is in the data
 
