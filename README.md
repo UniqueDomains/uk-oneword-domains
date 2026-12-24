@@ -1,14 +1,14 @@
-# 98,674 Available One-Word .uk Domains
+# 102,799 Available One-Word .uk Domains
 
-98,674 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
+102,799 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 27 .uk sales in the last 12 months, median $1,000.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 98,674 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (17,845 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (88,493 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (28,824)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
+**[See all 102,799 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (19,913 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (92,404 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (29,779)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
 **How many one-word .uk domains are still available?**
 
-98,674 of the 120,350 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
+102,799 of the 124,595 .uk names tracked by Unique.domains are one-word names free to register today. This file holds 1,000 with their status and, when known, their price.
 
 **How much does a .uk domain cost?**
 
@@ -48,18 +48,18 @@ The first 20 names of the file in alphabetical order.
 | achorn.uk       | resell    | —              | —             | low    | 6      |
 | achronic.uk     | available | $5.42          | $5.42         | low    | 8      |
 | acidophilic.uk  | available | $5.30          | $5.30         | low    | 11     |
+| actualness.uk   | available | $6.98          | $9.98         | low    | 10     |
+| adviseress.uk   | available | $5.30          | $5.30         | low    | 10     |
 | aerially.uk     | available | $6.49          | $6.49         | low    | 8      |
 | affectedness.uk | available | $6.98          | $9.98         | low    | 12     |
-| affronte.uk     | available | $5.42          | $5.42         | low    | 8      |
 | aflare.uk       | available | $5.30          | $5.30         | low    | 6      |
 | afterbay.uk     | available | $6.49          | $6.49         | low    | 8      |
+| aftergrass.uk   | available | $5.42          | $5.42         | low    | 11     |
 | aftersmile.uk   | available | $5.30          | $5.30         | low    | 10     |
 | agenize.uk      | available | $6.49          | $6.49         | low    | 7      |
 | agnopeptide.uk  | available | $6.98          | $9.98         | low    | 11     |
 | agogic.uk       | available | $6.08          | $6.08         | low    | 6      |
 | agreeance.uk    | available | $6.49          | $6.49         | low    | 9      |
-| airbrasion.uk   | available | $5.30          | $5.30         | low    | 10     |
-| akathisia.uk    | available | $5.42          | $5.42         | low    | 9      |
 
 ## What is in the data
 
