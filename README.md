@@ -1,10 +1,10 @@
 # 122,079 Available One-Word .uk Domains
 
-122,079 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 25 .uk sales in the last 12 months, median $1,000.
+122,079 one-word .uk names are free to register today. Cheapest first year $4.37 at Porkbun, renewal $5.66 there. 24 .uk sales in the last 12 months, median $1,100.
 
 This file is a sample: 1,000 names you can still register or buy, refreshed every night. They are coming from [Unique.domains](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_product), the most advanced, complete and up-to-date database of the strongest domain names still available.
 
-**[See all 122,079 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (30,662 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (110,468 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
+**[See all 122,079 names at unique.domains/tld/uk](https://unique.domains/tld/uk?utm_source=github&utm_medium=referral&utm_campaign=repo_uk_oneword_domains&utm_content=first_see_all)** • [CSV (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.csv) • [JSON (1,000 names)](https://github.com/UniqueDomains/uk-oneword-domains/raw/main/uk.json) • [.com list (32,129 available)](https://github.com/UniqueDomains/com-oneword-domains) • [.ai list (111,627 available)](https://github.com/UniqueDomains/ai-oneword-domains) • [Expired list (31,199)](https://github.com/UniqueDomains/expired-oneword-domains) • [Star this list to find it again](https://github.com/UniqueDomains/uk-oneword-domains/stargazers)
 
 **How many one-word .uk domains are still available?**
 
@@ -16,7 +16,7 @@ Porkbun is the cheapest first year today at $4.37, and renews at $5.66.
 
 **What do .uk domains sell for?**
 
-25 .uk sales in the last 12 months, median $1,000.
+24 .uk sales in the last 12 months, median $1,100.
 
 ## Download
 
@@ -78,7 +78,7 @@ Types and formats: [DATA_DICTIONARY.md](./DATA_DICTIONARY.md).
 
 ## Methodology
 
-- The files hold 1,000 rows of the 89,416 names in the live list.
+- The files hold 1,000 rows of the 99,627 names in the live list.
 - Every row is a one-word domain name.
 - Check a name before you act on it: a status or a price can change.
 
